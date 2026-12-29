@@ -137,9 +137,7 @@ Always building, always learning.
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Moamen0&theme=github-dark&hide_border=true" width="100%"/>
 </p>
-@@ -131,12 +74,9 @@
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moamen0&layout=compact&theme=github_dark&hide_border=true" width="49%"/>
-</p>
+
 
 ## ✍️ Dev Quote
 
