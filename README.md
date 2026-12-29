@@ -13,7 +13,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=520&lines=Flutter+Developer;Clean+Architecture+%C2%B7+BLoC"/>
 </p>
 
-### `> whoami`
+### `> Who am i`
 
 ```yaml
 name: Moamen Abdallah
